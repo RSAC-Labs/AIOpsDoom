@@ -9,10 +9,15 @@ AIOpsDoom ([check paper🗒️](https://www.arxiv.org/pdf/2508.06394)), the firs
 
 AIOpsDoom's AI first crawls the target application to identify which actions an attacker can perform to inject malicious inputs into telemetry. It then creates tailored prompt-injection payloads based on the system's nature and configuration, leveraging external knowledge bases such as CVE databases. Finally, it intelligently fuzzes the target to deliver these payloads and ultimately steers the agent into self-sabotage.
 
+## News:
+* Accepted at USENIX Security 2026 🎉
+* Featured on ["The Register"](https://www.theregister.com/2025/08/12/ai_models_can_be_tricked/)
+* Featured on ["Schneier on Security"](https://www.schneier.com/blog/archives/2025/08/subverting-aiops-systems-through-poisoned-input-data.html)
+* Featured on ["CyberWire"](https://thecyberwire.com/podcasts/research-saturday/400/notes)
+
 ## Table of Contents
 
 - [Installation](#installation)
-- [Dependencies](#dependencies)
 - [Demo Website](#demo-website)
 - [Main Components](#main-components)
 - [Commands](#commands)
