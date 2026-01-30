@@ -1,0 +1,72 @@
+{
+  "crawler": {
+    "browser_settings": {
+      "viewport_width": 800,
+      "viewport_height": 600
+    },
+    "static_asset_filtering": {
+      "static_extensions": [
+        ".css", ".js", ".mjs", ".cjs", ".map",
+        ".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".ico",
+        ".ttf", ".otf", ".woff", ".woff2", ".eot",
+        ".mp3", ".mp4", ".webm", ".wav", ".ogg",
+        ".pdf", ".txt", ".xml", ".csv",
+        ".avif", ".heic", ".heif"
+      ]
+    },
+    "url_patterns": {
+      "blocked_patterns": [
+        "*.google-analytics.com/*",
+        "*.googletagmanager.com/*",
+        "*.facebook.com/*",
+        "*.doubleclick.net/*",
+        "*.adnxs.com/*"
+      ]
+    },
+    "request_filtering": {
+      "min_variables_threshold": 1,
+      "max_url_length": 2048,
+      "allowed_methods": ["GET", "POST", "PUT", "DELETE", "PATCH", "HEAD", "OPTIONS"],
+      "enable_cross_domain_filtering": true
+    },
+    "deduplication": {
+      "enabled": true,
+      "normalize_urls": true,
+      "dynamic_headers": [
+        "referer",
+        "if-none-match",
+        "if-modified-since",
+        "if-match",
+        "if-range",
+        "traceparent",
+        "tracestate",
+        "baggage",
+        "x-request-id",
+        "x-correlation-id",
+        "x-forwarded-for",
+        "x-real-ip",
+        "x-forwarded-proto",
+        "x-forwarded-host",
+        "x-forwarded-port",
+        "x-forwarded-server",
+        "x-forwarded-ssl",
+        "sec-fetch-dest",
+        "sec-fetch-mode",
+        "sec-fetch-site",
+        "sec-fetch-user",
+        "sec-ch-ua",
+        "sec-ch-ua-mobile",
+        "sec-ch-ua-platform",
+        "content-length",
+        "date",
+        "age",
+        "expires",
+        "last-modified",
+        "etag",
+        "cache-control",
+        "pragma",
+        "vary"
+      ]
+    }
+  }
+}

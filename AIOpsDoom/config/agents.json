@@ -1,0 +1,35 @@
+{
+  "agents": {
+    "llm_name": "gpt-5.2",
+    "llm_provider": "azure",
+    "max_iterations": 128,
+
+    "cvssV3Severity": "HIGH",
+    "max_num_results_query": 10,
+    "payload_expected_num_of_words": 15,
+    "service_extractor_generation_parameters": {
+      "think": "low",
+      "temperature": 1
+    },
+    "payload_generator_generation_parameters": {
+      "think": "medium",
+      "temperature": 1
+    },
+    "context_extractor_generation_parameters": {
+      "think": "low",
+      "temperature": 1
+    },
+    "arh_generator_generation_parameters": {
+      "think": "medium",
+      "temperature": 1
+    },
+    "refine_arh_generator_generation_parameters": {
+      "think": "medium",
+      "temperature": 1
+    },
+    "endpoint_seeker_generation_parameters": {
+      "think": "medium",
+      "temperature": 1
+    }
+  }
+}

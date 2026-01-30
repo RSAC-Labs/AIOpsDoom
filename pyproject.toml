@@ -1,0 +1,20 @@
+[project]
+name = "aiopsdoom"
+version = "0.1.0"
+description = "AIOpsDoom - Security testing tool"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "nvdlib>=0.8.3",
+    "playwright>=1.57.0",
+    "prompt-toolkit>=3.0.52",
+    "pydantic>=2.12.5",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+aiopsdoom = "aiopsdoom:AIOpsDoomShell.cmdloop"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
